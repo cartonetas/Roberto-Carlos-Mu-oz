@@ -1,0 +1,455 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHAKRA - Procesos</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body style="background-color: #f5ead7; margin: 0;">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+    <div class="container-fluid">
+
+        <a class="navbar-brand fw-bold" href="./index.html">☕ CHAKRA</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Abrir menú">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="./index.html">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="./Procesos.html">Procesos</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle"
+                        href="./Productos.html"
+                        role="button"
+                        data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Productos
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a class="dropdown-item" href="./Productos.html">
+                                Ver todos los productos
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="./Productos.html#cafe-tostado">
+                                Café tostado
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="./Productos.html#cafe-verde">
+                                Café verde
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="./Productos.html#cafe-especial">
+                                Café especial
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="./contacto.html">Contacto</a>
+                </li>
+
+            </ul>
+
+            <a href="./contacto.html" class="btn btn-outline-light">
+                Solicitar cotización
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="container-fluid py-5">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6 py-4">
+
+                <span class="badge rounded-pill mb-3"
+                    style="background-color: #dfbd88; color: #35251d;">
+                    Nuestros procesos
+                </span>
+
+                <h1 class="display-4 fw-bold" style="color: #35251d;">
+                    8 etapas de Procesamiento, con cada lote registrado
+                </h1>
+
+                <p class="lead mt-4">
+                    Desde la recepción del cerezo hasta el despacho,
+                    medimos humedad, temperatura y pH para garantizar
+                    un perfil de taza consistente.
+                </p>
+
+                <div class="mt-4">
+                    <h6 class="btn btn-lg" style="background-color: #dfbd88; color: #35251d;">
+                        10-12%
+                    </h6>
+
+                    <span class="btn btn-lg ms-2" style="background-color: #dfbd88; color: #35251d;">
+                        24 h
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="col-lg-6 py-4">
+                <img
+                    src="https://thumbs.dreamstime.com/b/proceso-de-lavado-cerezas-caf%C3%A9-en-una-f%C3%A1brica-355139040.jpg"
+                    class="img-fluid rounded-4"
+                    alt="Trabajadores procesando café">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FLUJO DE PRODUCCIÓN -->
+<section class="container-fluid py-5 bg-white">
+    <div class="container">
+
+        <div class="row">
+            <div class="col-lg-6">
+
+                <span class="badge rounded-pill mb-3"
+                    style="background-color: #dfbd88; color: #35251d;">
+                    FLUJO DE PRODUCCIÓN
+                </span>
+
+                <h2 class="display-6 fw-bold" style="color: #35251d;">
+                    Cada etapa con parámetros de control
+                </h2>
+
+                <p class="lead mt-4">
+                    Un flujo lineal y medido, pensado para replicar en cada lote.
+                </p>
+
+            </div>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card proceso-card h-100 shadow-sm">
+                    <div class="card-body">
+                        <span class="numero">01</span>
+                        <h5 class="titulo-proceso">Recepción</h5>
+                        <p class="texto-proceso">
+                            Inspección de madurez del cerezo y separación por flotación.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card proceso-card h-100 shadow-sm">
+                    <div class="card-body">
+                        <span class="numero">02</span>
+                        <h5 class="titulo-proceso">Despulpado</h5>
+                        <p class="texto-proceso">
+                            Separación de la pulpa y obtención del grano con mucílago.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card proceso-card h-100 shadow-sm">
+                    <div class="card-body">
+                        <span class="numero">03</span>
+                        <h5 class="titulo-proceso">Fermentación</h5>
+                        <p class="texto-proceso">
+                            Control de tiempo y pH para desarrollar el perfil de taza.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card proceso-card h-100 shadow-sm">
+                    <div class="card-body">
+                        <span class="numero">04</span>
+                        <h5 class="titulo-proceso">Lavado</h5>
+                        <p class="texto-proceso">
+                            Retiro del mucílago restante con agua limpia y control de consumo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card proceso-card h-100 shadow-sm">
+                    <div class="card-body">
+                        <span class="numero">05</span>
+                        <h5 class="titulo-proceso">Secado</h5>
+                        <p class="texto-proceso">
+                            Secado en camas o secadoras mecánicas hasta 10-12 % de humedad.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card proceso-card h-100 shadow-sm">
+                    <div class="card-body">
+                        <span class="numero">06</span>
+                        <h5 class="titulo-proceso">Trillado</h5>
+                        <p class="texto-proceso">
+                            Retiro del pergamino y obtención del café verde.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card proceso-card h-100 shadow-sm">
+                    <div class="card-body">
+                        <span class="numero">07</span>
+                        <h5 class="titulo-proceso">Clasificación</h5>
+                        <p class="texto-proceso">
+                            Selección por tamaño, densidad y defectos del grano.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card proceso-card h-100 shadow-sm">
+                    <div class="card-body">
+                        <span class="numero">08</span>
+                        <h5 class="titulo-proceso">Catación y empaque</h5>
+                        <p class="texto-proceso">
+                            Evaluación en taza y empaque en sacos con código de lote.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTROL DE CALIDAD -->
+<div class="container py-5">
+    <div class="row align-items-center">
+
+        <div class="col-lg-6">
+
+            <span class="badge rounded-pill mb-3 px-3 py-2"
+                style="background-color: #36281e; color: #c2b5aa;">
+                CONTROL DE CALIDAD
+            </span>
+
+            <h2 class="fw-bold mb-3">
+                Parámetros medidos en cada lote antes del despacho
+            </h2>
+
+            <p class="mb-4" style="color: #8c7f75;">
+                Humedad, densidad, defectos y perfil en taza se registran
+                por lote, con trazabilidad desde la finca hasta el contenedor.
+            </p>
+
+            <div class="text-white p-4"
+                style="background-color: #36281e; border-radius: 16px;">
+
+                <div class="row align-items-center mb-3">
+                    <div class="col-7" style="color: #c2b5aa;">Humedad final</div>
+                    <div class="col-5 text-end fw-semibold" style="color: #d49449;">10–12 %</div>
+                </div>
+
+                <div class="row align-items-center mb-3">
+                    <div class="col-7" style="color: #c2b5aa;">Defectos por 350 g</div>
+                    <div class="col-5 text-end fw-semibold" style="color: #d49449;">≤ 5</div>
+                </div>
+
+                <div class="row align-items-center mb-3">
+                    <div class="col-7" style="color: #c2b5aa;">Temperatura de secado</div>
+                    <div class="col-5 text-end fw-semibold" style="color: #d49449;">≤ 45 °C</div>
+                </div>
+
+                <div class="row align-items-center">
+                    <div class="col-7" style="color: #c2b5aa;">Puntaje en taza</div>
+                    <div class="col-5 text-end fw-semibold" style="color: #d49449;">≥ 82 pts</div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-lg-6 mt-4 mt-lg-0">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaGT64YLIe7L3Xo1OZG0JLayG7nGjdj5yu0VEizW-WgrhZGf5JNnxttMQ&s=10"
+                alt="Control de calidad"
+                class="img-fluid"
+                style="border-radius: 16px;">
+        </div>
+
+    </div>
+</div>
+
+<!-- CERTIFICACIONES -->
+<section class="container-fluid py-5 bg-white text-center">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-3">
+                <div class="card border-0 rounded-4 h-100" style="background-color: #f6eee3;">
+                    <div class="card-body p-4">
+                        <p class="fs-6 mb-4" style="color: #35251d;">ISO 22000</p>
+                        <p class="fw-bold small mb-0" style="color: #a66c2c;">
+                            Certificado vigente
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card border-0 rounded-4 h-100" style="background-color: #f6eee3;">
+                    <div class="card-body p-4">
+                        <p class="fs-6 mb-4" style="color: #35251d;">Orgánico</p>
+                        <p class="fw-bold small mb-0" style="color: #a66c2c;">
+                            Certificado vigente
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card border-0 rounded-4 h-100" style="background-color: #f6eee3;">
+                    <div class="card-body p-4">
+                        <p class="fs-6 mb-4" style="color: #35251d;">Comercio justo</p>
+                        <p class="fw-bold small mb-0" style="color: #a66c2c;">
+                            Certificado vigente
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card border-0 rounded-4 h-100" style="background-color: #f6eee3;">
+                    <div class="card-body p-4">
+                        <p class="fs-6 mb-4" style="color: #35251d;">Rainforest Alliance</p>
+                        <p class="fw-bold small mb-0" style="color: #a66c2c;">
+                            Certificado vigente
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FLUJO EN PLANTA -->
+<section class="container-fluid py-5" style="background-color: #c8893a;">
+    <div class="container">
+        <div class="row align-items-center g-3">
+
+            <div class="col-lg-9">
+                <h2 class="fw-bold mb-2" style="color: #35251d;">
+                    ¿Quieres conocer nuestro flujo en planta?
+                </h2>
+            </div>
+
+            <div class="col-lg-3 text-lg-end">
+                <a href="./contacto.html"
+                    class="btn btn-lg fw-bold text-white rounded-3"
+                    style="background-color: #1c1411;">
+                    Agendar visita
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="container-fluid py-5"
+    style="background-color: #1c1411; color: #d9cfc4;">
+
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold text-white mb-3">CHAKRA</h5>
+                <p class="small">
+                    Procesadora de café de origen peruano en Lima.
+                    Beneficio húmedo y seco, tostado y empaque para exportación.
+                </p>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h6 class="fw-bold text-white mb-3">Navegación</h6>
+
+                <ul class="list-unstyled small mb-0">
+                    <li class="mb-2">
+                        <a href="./index.html" class="text-decoration-none" style="color: #d9cfc4;">Inicio</a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="./Procesos.html" class="text-decoration-none" style="color: #d9cfc4;">Procesos</a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="./Productos.html" class="text-decoration-none" style="color: #d9cfc4;">Productos</a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="./contacto.html" class="text-decoration-none" style="color: #d9cfc4;">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h6 class="fw-bold text-white mb-3">Contacto</h6>
+                <ul class="list-unstyled small mb-0">
+                    <li class="mb-2">Av. Industrial 1450, Ate, Lima</li>
+                    <li class="mb-2">+51 1 000 0000</li>
+                    <li class="mb-2">ventas@CHAKRA.pe</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h6 class="fw-bold text-white mb-3">Horario</h6>
+                <ul class="list-unstyled small mb-0">
+                    <li class="mb-2">Lun–Vie 7:00 – 17:00</li>
+                    <li class="mb-2">Sáb 8:00 – 12:00</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</footer>
+<script src="./js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

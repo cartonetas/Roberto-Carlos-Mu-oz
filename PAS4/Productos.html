@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos · CHAKRA</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/bootstrap.js"></script>
+</head>
+
+<body style="background-color: #f5ead7; margin: 0;">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+  <div class="container-fluid">
+
+    <a class="navbar-brand fw-bold" href="index.html">☕ CHAKRA</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Procesos.html">Procesos</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" aria-current="page" href="Productos.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Productos
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Productos.html">Ver todos los productos</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="productos.html#cafe-tostado">Café tostado</a></li>
+            <li><a class="dropdown-item" href="productos.html#cafe-verde">Café verde</a></li>
+            <li><a class="dropdown-item" href="productos.html#cafe-especial">Café especial</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contacto.html">Contacto</a>
+        </li>
+      </ul>
+
+      <a href="contacto.html" class="btn btn-outline-light">Solicitar cotización</a>
+
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="container-fluid py-5">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6 py-4">
+                <span class="badge rounded-pill mb-3"
+                    style="background-color: #dfbd88; color: #35251d;">
+                  CATÁLOGO DE PRODUCTOS     
+                </span>
+
+                <h1 class="display-4 fw-bold" style="color: #35251d;">
+                    Café de origen peruano, para exportación e industria
+                </h1>
+
+                <p class="lead mt-4">
+                    Presentaciones en sacos de 60kg o formatos retail. Solicita muestras y cotización por volumen.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- NUESTROS PRODUCTOS ORGÁNICOS -->
+<section class="seccion-productos py-5">
+  <div class="container">
+    <h2 class="titulo-seccion">Nuestros Productos Orgánicos</h2>
+
+    <div class="row g-4">
+      <!-- 1. Café verde · Cajamarca -->
+      <div class="col-md-6 col-lg-4" id="cafe-verde">
+        <div class="card-producto p-3 h-100 d-flex flex-column">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6WeSwSdz0els8n2d6E31SBZeHmFxS0KY6rSiyXVGXsx6zoTRUPuhUdlY&s=10" alt="Café verde Cajamarca" class="img-producto mb-3">
+          <span class="formato-label">SACO 60 KG</span>
+          <h3 class="titulo-producto">Café verde · Cajamarca</h3>
+          <p class="desc-producto">Taza balanceada con notas de chocolate y caramelo.</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center pt-2">
+            <span class="precio-label">Precio según volumen</span>
+            <a href="contacto.html" class="btn-cotizar">Cotizar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Café tostado · Chanchamayo -->
+      <div class="col-md-6 col-lg-4" id="cafe-tostado">
+        <div class="card-producto p-3 h-100 d-flex flex-column">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT83qTCgpaku_nbq8R6LvRnbJpNDDtucfS_t8oz7DPIKMySCJeUf5VuJUI&s=10" alt="Café tostado Chanchamayo" class="img-producto mb-3">
+          <span class="formato-label">BOLSA 1 KG</span>
+          <h3 class="titulo-producto">Café tostado · Chanchamayo</h3>
+          <p class="desc-producto">Tueste medio con cuerpo sedoso y acidez cítrica.</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center pt-2">
+            <span class="precio-label">Precio según volumen</span>
+            <a href="contacto.html" class="btn-cotizar">Cotizar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Café molido · Villa Rica -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card-producto p-3 h-100 d-flex flex-column">
+          <img src="https://thumbs.dreamstime.com/b/frasco-de-vidrio-lleno-caf%C3%A9-molido-oscuro-aislado-sobre-fondo-blanco-un-transparente-que-contiene-color-marr%C3%B3n-con-una-tapa-413279923.jpg" alt="Café molido Villa Rica" class="img-producto mb-3">
+          <span class="formato-label">BOLSA 250 G</span>
+          <h3 class="titulo-producto">Café molido · Villa Rica</h3>
+          <p class="desc-producto">Molienda media para cafetera de filtro y prensa.</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center pt-2">
+            <span class="precio-label">Precio según volumen</span>
+            <a href="contacto.html" class="btn-cotizar">Cotizar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Orgánico · Junín -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card-producto p-3 h-100 d-flex flex-column">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1tE8GfzinqM5pF1AWoxSvt9TdkNYIRjgljdDeL-gTGfXYL_lLompboZE&s=10" alt="Orgánico Junín" class="img-producto mb-3">
+          <span class="formato-label">SACO 60 KG</span>
+          <h3 class="titulo-producto">Orgánico · Junín</h3>
+          <p class="desc-producto">Certificado orgánico, perfil frutal y dulzor alto.</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center pt-2">
+            <span class="precio-label">Precio según volumen</span>
+            <a href="contacto.html" class="btn-cotizar">Cotizar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Especialidad · Cusco -->
+      <div class="col-md-6 col-lg-4" id="cafe-especial">
+        <div class="card-producto p-3 h-100 d-flex flex-column">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzokNtlYp5oeKBvUNFPlmbPl9S4wPFtpRiCQFbkAkprwaCSGOaCAMxVFHm&s=10" alt="Especialidad Cusco" class="img-producto mb-3">
+          <span class="formato-label">SACO 30 KG</span>
+          <h3 class="titulo-producto">Especialidad · Cusco</h3>
+          <p class="desc-producto">Lote de altura con perfil floral y notas de durazno.</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center pt-2">
+            <span class="precio-label">Precio según volumen</span>
+            <a href="contacto.html" class="btn-cotizar">Cotizar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Blend exportación · Norte -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card-producto p-3 h-100 d-flex flex-column">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfxkeT-JZEW9VJA_c6-RsZyoIVT2MI8KNksCpDCINdk-kSl6qAFOlBYaiW&s=10" alt="Blend exportación Norte" class="img-producto mb-3">
+          <span class="formato-label">SACO 60 KG</span>
+          <h3 class="titulo-producto">Blend exportación · Norte</h3>
+          <p class="desc-producto">Mezcla estable para espresso con cuerpo medio.</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center pt-2">
+            <span class="precio-label">Precio según volumen</span>
+            <a href="contacto.html" class="btn-cotizar">Cotizar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LLAMADO A LA ACCIÓN -->
+<section class="container-fluid py-5" style="background-color: #c8893a;">
+    <div class="container">
+        <div class="row align-items-center g-3">
+
+            <div class="col-lg-9">
+                <h2 class="fw-bold mb-2" style="color: #35251d;">
+                    ¿No sabes qué perfil elegir?
+                </h2>
+                <p class="mb-0" style="color: #35251d;">
+                   Te enviamos muestras de 250g con fichas de taza para que pruebes antes de cotizar.
+                </p>
+            </div>
+
+            <div class="col-lg-3 text-lg-end">
+                <a href="contacto.html" class="btn btn-lg fw-bold text-white rounded-3"
+                   style="background-color: #1c1411;">
+                    Solicitar muestras
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="container-fluid py-5" style="background-color: #1c1411; color: #d9cfc4;">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold text-white mb-3">CHAKRA</h5>
+                <p class="small">
+                    Procesadora de café de origen peruano en Lima.
+                    Beneficio húmedo y seco, tostado y empaque para exportación.
+                </p>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h6 class="fw-bold text-white mb-3">Navegación</h6>
+                <ul class="list-unstyled small mb-0">
+                    <li class="mb-2"><a href="index.html" class="text-decoration-none" style="color: #d9cfc4;">Inicio</a></li>
+                    <li class="mb-2"><a href="Procesos.html" class="text-decoration-none" style="color: #d9cfc4;">Procesos</a></li>
+                    <li class="mb-2"><a href="Productos.html" class="text-decoration-none" style="color: #d9cfc4;">Productos</a></li>
+                    <li class="mb-2"><a href="contacto.html" class="text-decoration-none" style="color: #d9cfc4;">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h6 class="fw-bold text-white mb-3">Contacto</h6>
+                <ul class="list-unstyled small mb-0">
+                    <li class="mb-2">Av. Industrial 1450, Ate, Lima</li>
+                    <li class="mb-2">+51 1 000 0000</li>
+                    <li class="mb-2">ventas@CHAKRA.pe</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h6 class="fw-bold text-white mb-3">Horario</h6>
+                <ul class="list-unstyled small mb-0">
+                    <li class="mb-2">Lun–Vie 7:00 – 17:00</li>
+                    <li class="mb-2">Sáb 8:00 – 12:00</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
